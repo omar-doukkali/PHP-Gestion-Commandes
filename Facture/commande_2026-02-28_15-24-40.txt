@@ -1,0 +1,13 @@
+Commande ID: 9
+Date: 2026-02-28 15:24:40
+
+Client:
+  Code: 3
+  Nom: bahi yousra
+  Email: bahiyousra@gmail.com
+
+Produit:
+  Nom: ubuntu
+  Prix unitaire: 20
+  Quantité: 2
+  Total: 40

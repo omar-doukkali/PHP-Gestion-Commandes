@@ -1,0 +1,13 @@
+Commande ID: 10
+Date: 2026-05-24 01:16:40
+
+Client:
+  Code: 4
+  Nom: Hilt Adam
+  Email: adamhilt@comacst.net
+
+Produit:
+  Nom: kali
+  Prix unitaire: 10
+  Quantité: 15
+  Total: 150

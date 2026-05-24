@@ -1,0 +1,13 @@
+Commande ID: 1
+Date: 2026-02-27 01:52:05
+
+Client:
+  Code: 1
+  Nom: doukkali omar
+  Email: omardoukkali5@gmail.com
+
+Produit:
+  Nom: kali
+  Prix unitaire: 10
+  Quantité: 2
+  Total: 20

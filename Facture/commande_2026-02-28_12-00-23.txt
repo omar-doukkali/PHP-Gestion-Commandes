@@ -1,0 +1,13 @@
+Commande ID: 3
+Date: 2026-02-28 12:00:23
+
+Client:
+  Code: 3
+  Nom: bahi yousra
+  Email: bahiyousra@gmail.com
+
+Produit:
+  Nom: debian
+  Prix unitaire: 30
+  Quantité: 10
+  Total: 300

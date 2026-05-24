@@ -1,0 +1,13 @@
+Commande ID: 4
+Date: 2026-02-28 13:01:36
+
+Client:
+  Code: 4
+  Nom: stitou mounia
+  Email: stitomounia@gmail.com
+
+Produit:
+  Nom: windwos
+  Prix unitaire: 20
+  Quantité: 5
+  Total: 100

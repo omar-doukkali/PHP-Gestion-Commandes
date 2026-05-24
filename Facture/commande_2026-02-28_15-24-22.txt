@@ -1,0 +1,13 @@
+Commande ID: 8
+Date: 2026-02-28 15:24:22
+
+Client:
+  Code: 2
+  Nom: mrini hasan
+  Email: hsanmrini@gmail.com
+
+Produit:
+  Nom: kali
+  Prix unitaire: 10
+  Quantité: 5
+  Total: 50
